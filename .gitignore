@@ -1,0 +1,22 @@
+# 1. 隱藏機密資訊 (⚠️ 最重要！！絕對不能傳上 GitHub)
+.env
+
+# 2. 虛擬環境 (檔案太大，用 requirements.txt 替代即可)
+venv/
+env/
+
+# 3. Python 暫存檔 (執行時自動產生的垃圾檔)
+__pycache__/
+*.pyc
+*.pyo
+
+# 4. 本地端資料庫 (避免蓋掉別人的測試資料)
+db.sqlite3
+*.sqlite3
+
+# 5. Mac 系統產生的隱藏垃圾檔 (必加，不然會很煩)
+.DS_Store
+
+# 6. 編輯器設定檔 (VS Code / PyCharm 等)
+.vscode/
+.idea/
